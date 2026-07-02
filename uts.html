@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Registrasi Seminar</title>
+    <link rel="stylesheet" href="uye.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="judul">
+        <h2>Seminar Teknologi BEM Universitas Cahaya Surya  </h2>
+
+        <p>
+            Tema : Seminar Teknologi Nasional 2026 merupakan kegiatan seminar yang diselenggarakan oleh BEM Universitas Cahaya Surya untuk menambah wawasan mahasiswa dan masyarakat mengenai perkembangan teknologi di era digital.
+            Tempat : Aula Lantai 3, Universitas Cahaya Surya
+        </p>
+
+        <p>
+            Diselenggarakan oleh: BEM Universitas Cahaya Surya
+        </p>
+    </div>
+
+    <hr>
+
+    <h3>Form Registrasi Peserta</h3>
+
+    <form>
+
+        <label>Nama Lengkap:</label>
+        <input type="text" placeholder="Masukkan nama lengkap">
+
+        <label>Email:</label>
+        <input type="email" placeholder="@email.com">
+
+        <label>Password:</label>
+        <input type="password" placeholder="Buat password">
+
+        <label>Tanggal Lahir:</label>
+        <input type="date">
+
+        <label>Jenis Kelamin:</label>
+
+        <div class="radio-group">
+            <input type="radio" name="jk"> Laki-laki <br>
+            <input type="radio" name="jk"> Perempuan
+        </div>
+
+        <label>Program Studi:</label>
+
+        <select>
+            <option>-- Pilih Program Studi --</option>
+            <option>Teknik Informatika</option>
+            <option>Manajemen</option>
+            <option>Teknik Mesin</option>
+            <option>Akutansi</option>
+        </select>
+
+        <label>Hobi:</label>
+
+        <div class="checkbox-group">
+            <input type="checkbox"> Nyanyi <br>
+            <input type="checkbox"> Memasak <br>
+            <input type="checkbox"> Menulis <br>
+            <input type="checkbox"> Menjahit
+        </div>
+
+        <label>Alamat:</label>
+
+        <textarea placeholder="Masukkan alamat lengkap"></textarea>
+
+        <button type="submit" class="btn-submit">Submit</button>
+
+        <button type="reset" class="btn-reset">Reset</button>
+
+    </form>
+
+    <hr>
+
+    <footer>
+        © 2026 BEM Universitas Cahaya Surya —
+        Jl. Perintis Kemerdekaan 36A, Ngronggo, Kota Kediri
+    </footer>
+
+</div>
+
+</body>
+</html>
